@@ -62,15 +62,20 @@ ________________________________________________________________________________
 >   ![fork1](https://github.com/HariRaju37/WebMobile-2020Summer/blob/master/Web/ICP1/Documentation/fork1.PNG)
 
 ### 8.	Create a branch for your repo and make a pull request
-> - Created a branch named **ICP1 Branch*
+> - Created a branch named **ICP1 Branch**
 >   ![Branch](https://github.com/HariRaju37/WebMobile-2020Summer/blob/master/Web/ICP1/Documentation/Branch%20Creation.PNG)
 ___________________________________________________________________________________________
-> - Created a pull request named **ICP1 pull request*   
+> - Created a pull request named **ICP1 pull request**   
 >   ![pull](https://github.com/HariRaju37/WebMobile-2020Summer/blob/master/Web/ICP1/Documentation/pull%20request.PNG)
 ___________________________________________________________________________________________
 >   ![pull1](https://github.com/HariRaju37/WebMobile-2020Summer/blob/master/Web/ICP1/Documentation/pull%20request1.PNG)
 ___________________________________________________________________________________________
 >   ![pull2](https://github.com/HariRaju37/WebMobile-2020Summer/blob/master/Web/ICP1/Documentation/pull%20request2.PNG)
 
-### 9.	Create an issue and describe your pull request 
-10.	Sync both local repositories with the source and documentation folders with the remote 
+### 9.	Create an issue and describe your pull request
+> - Created an issue named **ICP1 Issue**
+>   ![issue](https://github.com/HariRaju37/WebMobile-2020Summer/blob/master/Web/ICP1/Documentation/Issue.PNG) 
+
+### 10.	Sync both local repositories with the source and documentation folders with the remote
+> - Synced local repository with remote
+>   ![sync](https://github.com/HariRaju37/WebMobile-2020Summer/blob/master/Web/ICP1/Documentation/sync1.PNG)
