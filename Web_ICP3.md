@@ -25,7 +25,7 @@ Below is the output:
 
 RWD Task:.Create a responsive page using bootstrap
 
-Steps:
+**Steps:**
 
 Used HTML to build the html
 
@@ -33,7 +33,7 @@ Used css to style the webpage
 
 used bootstrap to build the responsive pages
 
-Below is the output:
+**Below is the output:**
 
 ![](https://github.com/HariRaju37/WebMobile-2020Summer/blob/master/Web/ICP3/Documentation/Task2_responsive.PNG)
 
