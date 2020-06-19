@@ -14,3 +14,8 @@ Hover Image: Look at theImage IandImage IIfor reference. When the user mouse hov
 
 ![](https://github.com/HariRaju37/WebMobile-2020Summer/blob/master/Web/ICP4/Documentation/Task1_4.png)
 
+**Task 2:**
+
+GitHub User Finder:
+
+![](https://github.com/HariRaju37/WebMobile-2020Summer/blob/master/Web/ICP4/Documentation/Task2_1.PNG)
