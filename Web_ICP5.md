@@ -8,11 +8,11 @@ To design a To Do and Countdown Timer application.
 
 **Steps:**
 
-Created a new angular CLI project and named it as To-Do 
+Created a new angular CLI project and named it as **To-Do** 
 
 We can also create a project through terminal with the command **ng new To-do**
 
-After that i have added the **bootstrap **to the project and then i have added the To do components
+After that i have added the **bootstrap** to the project and then i have added the To do components
 
 Next step is to develop a **routing module** for the page routing, the code is written in routing module.
 
