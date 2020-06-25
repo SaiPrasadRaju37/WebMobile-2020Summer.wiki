@@ -22,5 +22,9 @@ Used the command **ng serve** in the terminal to run the program
 
 ![](https://github.com/HariRaju37/WebMobile-2020Summer/blob/master/Web/ICP5/Documentation/Todo%20code.PNG)
 
+Run the application on local host and below is the output:
+
+![](https://github.com/HariRaju37/WebMobile-2020Summer/blob/master/Web/ICP5/Documentation/Todo%20code.PNG)
+
 
 
