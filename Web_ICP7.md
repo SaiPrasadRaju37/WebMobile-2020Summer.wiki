@@ -38,11 +38,13 @@ MangoDB, Express.js, Node.js and MEAN Stack
 
 ![](https://github.com/HariRaju37/WebMobile-2020Summer/blob/master/Web/ICP7/Documentation/4.PNG)
 
-**Delete a Book:**
+**Delete a Book**
 
 ![](https://github.com/HariRaju37/WebMobile-2020Summer/blob/master/Web/ICP7/Documentation/delete.PNG)
 
+**After Delete**
 
+![](https://github.com/HariRaju37/WebMobile-2020Summer/blob/master/Web/ICP7/Documentation/afterdelete.PNG)
 
 
 
