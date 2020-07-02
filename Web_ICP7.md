@@ -1,0 +1,15 @@
+ICP7 is all about learning the concept of MEAN Stack application using MangoDb, Express.js and Node.js
+
+**Objective:**
+
+The objective of ICP7 is to develop a Library Management System, user should be able to add, delete and view the books.
+
+**programming Elements:**
+
+MangoDB, Express.js, Node.js and MEAN Stack
+
+**Project Structure:**
+
+![](https://github.com/HariRaju37/WebMobile-2020Summer/blob/master/Web/ICP7/Documentation/project%20stucture.PNG)
+
+
