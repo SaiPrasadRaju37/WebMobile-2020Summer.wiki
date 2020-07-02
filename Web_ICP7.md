@@ -16,4 +16,9 @@ MangoDB, Express.js, Node.js and MEAN Stack
 
 ![](https://github.com/HariRaju37/WebMobile-2020Summer/blob/master/Web/ICP7/Documentation/creating%20book.PNG)
 
+**Code for adding Book detail components:**
+
+![](https://github.com/HariRaju37/WebMobile-2020Summer/blob/master/Web/ICP7/Documentation/Bookdetail%20component.PNG)
+
+
 
