@@ -34,6 +34,11 @@ MangoDB, Express.js, Node.js and MEAN Stack
 
 ![](https://github.com/HariRaju37/WebMobile-2020Summer/blob/master/Web/ICP7/Documentation/3.PNG)
 
+**Details were added**
+
+![](https://github.com/HariRaju37/WebMobile-2020Summer/blob/master/Web/ICP7/Documentation/4.PNG)
+
+
 
 
 
