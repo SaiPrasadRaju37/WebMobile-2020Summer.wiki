@@ -28,3 +28,5 @@ The below code is an intended function to send an email
 
 ![](https://github.com/HariRaju37/WebMobile-2020Summer/blob/master/Mobile/ICP2/Documentation/Capture8.PNG)
 
+![](https://github.com/HariRaju37/WebMobile-2020Summer/blob/master/Mobile/ICP2/Documentation/output.PNG)
+
