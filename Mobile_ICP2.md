@@ -1,12 +1,14 @@
-Introduction:
+**Objective**:
+
 Learned basic concepts of intents, layouts, and views in android management. Designed Pizza ordering app.
 
-Implementation:
+**Implementation**:
+
 Pizza ordering app!
 
 The task given in this particular ICP is to understand the given starter code and add two buttons for getting the order summary and compose an email for the order.
 
-The below code is the declaration of price to the toppers.
+**The below code is the declaration of price to the toppers**
 
 ![](https://github.com/HariRaju37/WebMobile-2020Summer/blob/master/Mobile/ICP2/Documentation/Capture1.PNG)
 
