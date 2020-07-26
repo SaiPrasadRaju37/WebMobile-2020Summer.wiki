@@ -41,4 +41,7 @@ Once the user is validated the main page contains the text and a logout button. 
 
 ![](https://github.com/HariRaju37/WebMobile-2020Summer/blob/master/Mobile/ICP1/Documentation/Capture5.PNG)
 
+![](https://github.com/HariRaju37/WebMobile-2020Summer/blob/master/Mobile/ICP1/Documentation/Capture6.PNG)
+
+![](https://github.com/HariRaju37/WebMobile-2020Summer/blob/master/Mobile/ICP1/Documentation/Capture7.PNG)
 
